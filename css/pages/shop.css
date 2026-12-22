@@ -1,0 +1,427 @@
+
+/* =========================================
+   BROOKS AIR — SHOP PAGE
+   ========================================= */
+
+.shop-page {
+    background: #080808;
+    color: #fff;
+}
+
+.shop-hero {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 75% 45%, #292929 0%, transparent 42%),
+        linear-gradient(120deg, #050505, #171717 55%, #080808);
+}
+
+.shop-hero::after {
+    content: "BA";
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: clamp(250px, 38vw, 570px);
+    font-weight: 900;
+    line-height: .8;
+    color: rgba(255,255,255,.035);
+    pointer-events: none;
+}
+
+.shop-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,.45), transparent);
+}
+
+.shop-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 90px;
+    padding-bottom: 70px;
+}
+
+.shop-eyebrow,
+.section-eyebrow {
+    color: #aaa;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.shop-hero h1 {
+    margin: 24px 0 18px;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: clamp(65px, 10vw, 125px);
+    font-weight: 900;
+    line-height: .82;
+    letter-spacing: -3px;
+}
+
+.shop-hero h1 span,
+.shop-heading h2 span,
+.shop-statement h2 span {
+    color: #aaa;
+}
+
+.shop-hero-content > p {
+    max-width: 470px;
+    color: #bbb;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.shop-hero-bottom {
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 65px;
+    color: #888;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.shop-catalog {
+    background: #0b0b0b;
+}
+
+.shop-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.shop-heading h2 {
+    margin: 10px 0 0;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 900;
+    line-height: .95;
+}
+
+.shop-count {
+    color: #888;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.shop-toolbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+    padding: 15px 0;
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+}
+
+.shop-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    max-width: 390px;
+}
+
+.shop-search span {
+    color: #aaa;
+    font-size: 25px;
+}
+
+.shop-search input,
+.shop-controls select {
+    min-height: 44px;
+    border: 1px solid #333;
+    border-radius: 0;
+    background: #111;
+    color: #fff;
+    padding: 0 14px;
+    font: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.shop-search input {
+    width: 100%;
+}
+
+.shop-search input:focus,
+.shop-controls select:focus {
+    border-color: #aaa;
+}
+
+.shop-search input::placeholder {
+    color: #777;
+}
+
+.shop-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.shop-controls select {
+    cursor: pointer;
+}
+
+.shop-products {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 20px;
+}
+
+.shop-product-card {
+    min-width: 0;
+    background: #111;
+    border: 1px solid #202020;
+    transition: border-color .25s, transform .25s;
+}
+
+.shop-product-card:hover {
+    border-color: #666;
+    transform: translateY(-5px);
+}
+
+.shop-product-image {
+    position: relative;
+    display: block;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #1a1a1a;
+}
+
+.shop-product-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.shop-product-card:hover .shop-product-image img {
+    transform: scale(1.045);
+}
+
+.shop-product-placeholder {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+    color: #555;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 100px;
+    font-weight: 900;
+}
+
+.shop-product-tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    padding: 8px 10px;
+    background: #fff;
+    color: #080808;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.shop-product-info {
+    padding: 20px;
+}
+
+.shop-product-info h3 {
+    margin: 0 0 8px;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.shop-product-description {
+    min-height: 38px;
+    margin: 0 0 18px;
+    color: #999;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.shop-product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 1px solid #292929;
+    padding-top: 15px;
+}
+
+.shop-product-price {
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.shop-product-link {
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.shop-product-link:hover {
+    color: #aaa;
+}
+
+.shop-loading,
+.shop-empty {
+    grid-column: 1 / -1;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #999;
+}
+
+.shop-loader {
+    width: 32px;
+    height: 32px;
+    border: 2px solid #333;
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: shop-spin .8s linear infinite;
+}
+
+@keyframes shop-spin {
+    to { transform: rotate(360deg); }
+}
+
+.shop-loading p {
+    margin-top: 18px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.shop-empty[hidden] {
+    display: none;
+}
+
+.shop-empty span {
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.shop-empty h3 {
+    margin: 12px 0 5px;
+    color: #fff;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 42px;
+}
+
+.shop-empty p {
+    font-size: 13px;
+}
+
+.shop-reset {
+    margin-top: 15px;
+    padding: 13px 18px;
+    border: 1px solid #555;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.shop-error {
+    color: #ff7777;
+    font-size: 12px;
+}
+
+.shop-statement {
+    padding: 100px 0;
+    background: #eee;
+    color: #080808;
+}
+
+.shop-statement span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.shop-statement h2 {
+    margin: 20px 0 0;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: clamp(45px, 8vw, 95px);
+    font-weight: 900;
+    line-height: .9;
+}
+
+.shop-statement h2 span {
+    color: #777;
+    font-size: inherit;
+    letter-spacing: inherit;
+}
+
+@media (max-width: 850px) {
+    .shop-products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shop-toolbar {
+        flex-direction: column;
+    }
+
+    .shop-search {
+        max-width: none;
+    }
+
+    .shop-controls select {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .shop-hero {
+        min-height: 440px;
+    }
+
+    .shop-hero-bottom {
+        margin-top: 40px;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .shop-heading {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .shop-products {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-product-image {
+        aspect-ratio: 1.05 / 1;
+    }
+
+    .shop-controls {
+        flex-direction: column;
+    }
+
+    .shop-statement {
+        padding: 70px 0;
+    }
+}
