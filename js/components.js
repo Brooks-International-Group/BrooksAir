@@ -34,7 +34,7 @@ function renderHeader() {
 
                 <a class="logo" href="${basePath}/index.html">
                     <img
-                        src="${basePath}/Asset/Brooks_Air.jpeg"
+                        src="${basePath}/Asset/Brooks_Air.png"
                         alt="BROOKS AIR logo"
                     >
                     <span>BROOKS AIR</span>
