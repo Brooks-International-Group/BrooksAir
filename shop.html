@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | BROOKS AIR</title>
+    <meta name="description" content="Explore the BROOKS AIR collection. Discover footwear shaped by creativity, ambition and movement.">
+    <meta name="theme-color" content="#080808">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/pages/shop.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="shop-page">
+
+        <section class="shop-hero">
+            <div class="shop-hero-overlay"></div>
+
+            <div class="container shop-hero-content">
+                <span class="shop-eyebrow">BROOKS AIR / OFFICIAL STORE</span>
+                <h1>THE ART OF<br><span>MOVEMENT.</span></h1>
+                <p>Discover a new expression of footwear and identity.</p>
+
+                <div class="shop-hero-bottom">
+                    <span>DESIGNED TO STAND APART</span>
+                    <span>MOVE BEYOND LIMITS ↗</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop-catalog section-padding">
+            <div class="container">
+
+                <div class="shop-heading">
+                    <div>
+                        <span class="section-eyebrow">THE BROOKS AIR SELECTION</span>
+                        <h2>OUR <span>COLLECTION.</span></h2>
+                    </div>
+
+                    <span id="shop-count" class="shop-count">LOADING PRODUCTS</span>
+                </div>
+
+                <div class="shop-toolbar">
+
+                    <div class="shop-search">
+                        <span>⌕</span>
+                        <input
+                            type="search"
+                            id="shop-search"
+                            placeholder="Search the collection..."
+                            aria-label="Search products"
+                        >
+                    </div>
+
+                    <div class="shop-controls">
+
+                        <select id="shop-sort" aria-label="Sort products">
+                            <option value="newest">Latest arrivals</option>
+                            <option value="price-low">Price: low to high</option>
+                            <option value="price-high">Price: high to low</option>
+                            <option value="name">Name: A to Z</option>
+                        </select>
+
+                        <select id="shop-availability" aria-label="Filter availability">
+                            <option value="all">All products</option>
+                            <option value="available">Available only</option>
+                        </select>
+
+                    </div>
+                </div>
+
+                <div id="shop-products" class="shop-products" aria-live="polite">
+                    <div class="shop-loading">
+                        <div class="shop-loader"></div>
+                        <p>PREPARING THE COLLECTION...</p>
+                    </div>
+                </div>
+
+                <div id="shop-empty" class="shop-empty" hidden>
+                    <span>BA / 001</span>
+                    <h3>NOTHING FOUND.</h3>
+                    <p>Try another search or check back soon.</p>
+                    <button type="button" id="shop-reset" class="shop-reset">
+                        RESET FILTERS ↗
+                    </button>
+                </div>
+
+                <p id="shop-error" class="shop-error" role="alert"></p>
+
+            </div>
+        </section>
+
+        <section class="shop-statement">
+            <div class="container">
+                <span>BA / OUR MINDSET</span>
+                <h2>DON'T FOLLOW.<br><span>CREATE YOUR PATH.</span></h2>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script type="module" src="../js/components.js"></script>
+    <script type="module" src="../js/pages/shop.js"></script>
+
+</body>
+</html>
